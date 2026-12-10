@@ -1,0 +1,29 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "restyle",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "brand",
+  "axes": "light/grotesk-sans/chromatic-blue",
+  "nav": "kept sidebar",
+  "footer": "kept",
+  "imagery": "none",
+  "photos": [],
+  "entry": "none",
+  "signature": "kept: contract table and S-curve",
+  "sections": [
+   "executive",
+   "contracts",
+   "adherence",
+   "evolution",
+   "cash",
+   "map",
+   "risks",
+   "people"
+  ],
+  "waived": [],
+  "prompt": "ajuste o visual do projeto capex",
+  "date": "2026-12-10"
+ }
+]
